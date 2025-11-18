@@ -1,0 +1,1 @@
+This FAQ provides quick answers to common questions when working with the project. If you don’t find the answer you need, feel free to open an Issue or submit a new FAQ entry.
