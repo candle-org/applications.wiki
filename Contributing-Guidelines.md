@@ -26,19 +26,23 @@ Please review existing issues before creating a new one.
 ### **Issue Categories**
 
 #### 1. Bug Reports
+
 - Describe the issue clearly, including **steps to reproduce**, **expected**, and **actual results**.  
 - Provide **environment details** (e.g., OS, Python, MindSpore version).  
 - Attach **logs or screenshots** if available.
 
 #### 2. Feature Requests
+
 - Explain the motivation and expected benefit.  
 - Add examples or usage scenarios if possible.
 
 #### 3. Documentation Improvements
+
 - Specify the section or file needing updates.  
 - Suggest clear edits or additions.
 
 #### 4. Other Topics
+
 - For discussions or questions, state the goal and provide enough context.
 
 > 💡 **Tip:** Always use the Issue Template if provided, and fill in all required fields for clarity.
@@ -53,6 +57,7 @@ Follow the steps below for a clean and reviewable contribution process.
 ---
 
 ### **1. Fork the Repository**
+
 - On GitHub: click "Fork" on the top right.
 - Clone your fork and add upstream:
 
@@ -90,17 +95,77 @@ git checkout -b [prefix]/short-description
 
 ### **4. Make Changes and Commit**
 
-- Run all unit tests locally.
-- Perform linting and style checks using the same tools defined in the CI pipeline.
-- Confirm all tests pass before committing any changes.
-- Commit changes with a clear message:
+- Before committing any changes, ensure your contributions follow the repository structure, naming conventions, and quality standards outlined below.
 
+#### **4.1 Project Structure**
+
+- Organize by domain:
+Place applications under the appropriate domain directory (e.g., cv/, nlp/, audio/, etc/).
+- Organize by model within each domain:
+Within a domain, group notebooks by model (e.g., resnet/, bert/).
+
+#### **4.2 Keep Application Lists in Sync**  
+
+Whenever you add or modify an application:
+- Update the corresponding domain-level README (e.g., `cv/README.md`, `nlp/README.md`, `audio/README.md`)
+- Ensure the application list accurately reflects the new or updated content.
+
+#### **4.3 Notebook Naming Convention**  
+
+All notebooks must follow a standardized naming format that clearly indicates the workflow stage, model, and task: 
 ```bash
-git add .
-git commit -m "[Prefix] Brief description of changes"
+`[{train|finetune|inference}]_[model_name]_[task].ipynb`
+```
+For the exact naming format, please refer to the example notebook:    
+[train_resnet_classification.ipynb](https://github.com/BQBBLZ/applications/blob/master/ai_x/train_resnet_classification.ipynb)
+
+#### **4.4 Notebook Hygiene (Required)**  
+
+To avoid merge conflicts and reduce repository size, notebooks must not include execution outputs or runtime metadata.
+
+Before creating a PR:
+
+- Clone your GitHub repository
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
 ```
 
+- Install nbstripout
+```bash
+pip install nbstripout
+```
+
+- Clean the notebook manually(once)
+```bash
+python -m nbstripout <your-file-name>.ipynb 
+```
+
+- Enable automatic cleaning for future commits
+```bash
+nbstripout --install
+```
+
+This ensures that only code and Markdown cells are committed, while outputs and execution counts are stripped automatically.
+
+#### **4.5 Local Validation**
+
+Before committing:
+- Run all relevant unit tests locally.
+- Perform linting and style checks using the same tools defined in the CI pipeline.
+- Confirm that all checks pass.
+
+#### **4.6 Commit Changes**
+
+Use clear, descriptive commit messages:
+```bash
+git add .
+git commit -m "[Prefix] Brief description of changes" 
+```
+Common prefixes include: [Feature], [Fix], [Docs], [Refactor].
+
 ### **5. Push to Your Fork**
+
 ```bash
 git push origin [your-branch-name]
 ```
