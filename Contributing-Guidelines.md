@@ -103,6 +103,8 @@ git checkout -b [prefix]/short-description
 Place applications under the appropriate domain directory (e.g., cv/, nlp/, audio/, etc/).
 - Organize by model within each domain:
 Within a domain, group notebooks by model (e.g., resnet/, bert/).
+- Use snake_case for all file and directory names:
+Use lowercase letters and underscores (e.g., train_resnet_classification.ipynb), and avoid spaces or mixed casing.
 
 #### **4.2 Keep Application Lists in Sync**  
 
