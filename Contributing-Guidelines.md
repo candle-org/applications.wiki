@@ -127,12 +127,6 @@ To avoid merge conflicts and reduce repository size, notebooks must not include 
 
 Before creating a PR:
 
-- Clone your GitHub repository
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-```
-
 - Install nbstripout
 ```bash
 pip install nbstripout
