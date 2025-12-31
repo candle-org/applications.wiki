@@ -112,7 +112,7 @@ Whenever you add or modify an application:
 - Update the corresponding domain-level README (e.g., `cv/README.md`, `nlp/README.md`, `audio/README.md`)
 - Ensure the application list accurately reflects the new or updated content.
 
-#### **4.3 Notebook Naming Convention**  
+#### **4.3 Notebook Convention**  
 
 All notebooks must follow a standardized naming format that clearly indicates the workflow stage, model, and task: 
 ```bash
@@ -120,6 +120,8 @@ All notebooks must follow a standardized naming format that clearly indicates th
 ```
 For the exact naming format, please refer to the example notebook:    
 [train_resnet_classification.ipynb](https://github.com/BQBBLZ/applications/blob/master/ai_x/train_resnet_classification.ipynb)
+
+You may also use this notebook as a reference for coding style and overall notebook structure—please follow its template when preparing your submission.
 
 #### **4.4 Notebook Hygiene (Required)**  
 
