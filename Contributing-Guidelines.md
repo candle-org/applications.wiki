@@ -116,7 +116,7 @@ Whenever you add or modify an application:
 
 All notebooks must follow a standardized naming format that clearly indicates the workflow stage, model, and task: 
 ```bash
-`[{train|finetune|inference}]_[model_name]_[task].ipynb`
+[{train|finetune|inference}]_[model_name]_[task].ipynb
 ```
 For the exact naming format, please refer to the example notebook:    
 [train_resnet_classification.ipynb](https://github.com/BQBBLZ/applications/blob/master/ai_x/train_resnet_classification.ipynb)
