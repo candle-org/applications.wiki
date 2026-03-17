@@ -119,7 +119,7 @@ All notebooks must follow a standardized naming format that clearly indicates th
 [{train|finetune|inference}]_[model_name]_[task].ipynb
 ```
 For the exact naming format, please refer to the example notebook:    
-[train_resnet_classification.ipynb](https://github.com/BQBBLZ/applications/blob/master/ai_x/train_resnet_classification.ipynb)
+[train_resnet_classification.ipynb](https://github.com/mindspore-lab/applications/blob/dev/ai_x/train_resnet_classification.ipynb)
 
 You may also use this notebook as a reference for coding style and overall notebook structure—please follow its template when preparing your submission.
 
